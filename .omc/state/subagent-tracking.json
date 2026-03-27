@@ -1,0 +1,17 @@
+{
+  "agents": [
+    {
+      "agent_id": "a55c26df61fb91645",
+      "agent_type": "oh-my-claudecode:scientist",
+      "started_at": "2026-03-27T01:34:56.402Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-27T01:45:02.296Z",
+      "duration_ms": 605894
+    }
+  ],
+  "total_spawned": 1,
+  "total_completed": 1,
+  "total_failed": 0,
+  "last_updated": "2026-03-27T01:45:02.397Z"
+}

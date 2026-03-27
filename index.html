@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>비즈헬퍼 (BizHelper) — 발표자료</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;900&family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       CHROME — always on top
+  ══════════════════════════════════════════ -->
+
+  <!-- Bottom progress bar -->
+  <div id="progress-track">
+    <div id="progress-fill" style="width:25%"></div>
+  </div>
+
+  <!-- Nav dots -->
+  <nav id="nav-dots" aria-label="슬라이드 네비게이션">
+    <button class="dot active" aria-label="슬라이드 1"></button>
+    <button class="dot"        aria-label="슬라이드 2"></button>
+    <button class="dot"        aria-label="슬라이드 3"></button>
+    <button class="dot"        aria-label="슬라이드 4"></button>
+  </nav>
+
+  <!-- Slide counter -->
+  <div id="slide-counter" aria-live="polite">01 / 04</div>
+
+  <!-- Arrow navigation -->
+  <button id="btn-prev" class="nav-arr ghost" aria-label="이전 슬라이드">&#8249;</button>
+  <button id="btn-next" class="nav-arr"       aria-label="다음 슬라이드">&#8250;</button>
+
+
+  <!-- ══════════════════════════════════════════
+       DECK
+  ══════════════════════════════════════════ -->
+  <div id="deck">
+    <div id="wrapper">
+
+      <!-- ────────────────────────────────────
+           SLIDE 1  |  Yellow  |  서비스 소개
+      ──────────────────────────────────────── -->
+      <section class="slide s1" role="region" aria-label="슬라이드 1: 서비스 소개">
+        <div class="slide-bg"><div class="glow"></div></div>
+        <div class="slide-inner">
+
+          <!-- Left: text -->
+          <div class="s1-text">
+            <div class="s1-badge">
+              <span>⬡</span>
+              <span>BizHelper&nbsp;&nbsp;v1.0</span>
+            </div>
+
+            <h1 class="s1-title">
+              비즈헬퍼
+              <span class="s1-title-en">BizHelper</span>
+            </h1>
+
+            <p class="s1-subtitle">
+              정부지원사업, 찾는 것부터 신청까지<br />한 번에
+            </p>
+
+            <div class="s1-bullets">
+              <div class="s1-bullet">
+                <span class="bullet-dot"></span>
+                <span>지원사업 공고 이해와 서류 준비에 어려움을 느끼는 창업자를 위한 <strong>맞춤형 솔루션</strong></span>
+              </div>
+              <div class="s1-bullet">
+                <span class="bullet-dot"></span>
+                <span>단순 검색을 넘어 <strong>'신청 적합도 판정'</strong>과 <strong>'서류 자동화'</strong>를 제공</span>
+              </div>
+            </div>
+
+            <div class="s1-cta">
+              <span class="cta-tag">결론</span>
+              정보 격차를 기술로 해결합니다
+            </div>
+          </div>
+
+          <!-- Right: decorative orbital -->
+          <div class="s1-visual">
+            <div class="orbit-wrap">
+              <div class="orbit-ring ring-1"></div>
+              <div class="orbit-ring ring-2"></div>
+              <div class="orbit-center">BH</div>
+              <div class="orbit-node node-top">📋</div>
+              <div class="orbit-node node-right">🔍</div>
+              <div class="orbit-node node-bottom">✅</div>
+              <div class="orbit-node node-left">💡</div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- ────────────────────────────────────
+           SLIDE 2  |  Blue  |  기획 배경 / 타겟
+      ──────────────────────────────────────── -->
+      <section class="slide s2" role="region" aria-label="슬라이드 2: 기획 배경 및 타겟">
+        <div class="slide-bg"><div class="glow"></div></div>
+        <div class="slide-inner">
+
+          <div>
+            <div class="section-label lbl-b">SLIDE 02 — TARGET</div>
+            <h2 class="s2-title">누구를 위한 서비스인가?</h2>
+          </div>
+
+          <!-- Persona cards -->
+          <div class="s2-persona-grid">
+            <div class="card persona-card">
+              <div class="persona-icon">🚀</div>
+              <div class="persona-title">예비 / 초기 창업자</div>
+              <div class="persona-desc">
+                예비창업패키지, 청년창업사관학교에 도전하는<br />
+                기술 기반 스타트업 창업자
+              </div>
+              <div class="persona-tag">#예비창업패키지 &nbsp;#청년창업사관학교</div>
+            </div>
+            <div class="card persona-card">
+              <div class="persona-icon">🏭</div>
+              <div class="persona-title">소상공인</div>
+              <div class="persona-desc">
+                연 매출 5억 이하 제조 / 기술 기반 소상공인,<br />
+                정부 지원으로 성장을 모색하는 사업자
+              </div>
+              <div class="persona-tag">#제조업 &nbsp;#기술기반소상공인</div>
+            </div>
+          </div>
+
+          <!-- Core need -->
+          <div class="card need-card">
+            <span class="need-badge">핵심 니즈</span>
+            <p class="need-text">
+              "본인 자본금 부족을 정부 지원금
+              <strong>5천만 ~ 1억 원</strong>으로 해결하고자 하는 기술 창업자"
+            </p>
+          </div>
+
+          <!-- Hashtags -->
+          <div class="hashtag-row">
+            <span class="pill pill-b">#기술창업</span>
+            <span class="pill pill-b">#수출바우처</span>
+            <span class="pill pill-b">#R&amp;D지원금</span>
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- ────────────────────────────────────
+           SLIDE 3  |  Green  |  핵심 기능
+      ──────────────────────────────────────── -->
+      <section class="slide s3" role="region" aria-label="슬라이드 3: 핵심 기능">
+        <div class="slide-bg"><div class="glow"></div></div>
+        <div class="slide-inner">
+
+          <div>
+            <div class="section-label lbl-g">SLIDE 03 — FEATURES</div>
+            <h2 class="s3-title">
+              비즈헬퍼만의
+              <span class="accent-g">3단계</span> 핵심 기능
+            </h2>
+          </div>
+
+          <!-- Feature cards -->
+          <div class="feature-grid">
+
+            <div class="card feature-card">
+              <div class="f-num">01</div>
+              <div class="f-icon">🔍</div>
+              <div class="f-name">Smart Search</div>
+              <div class="f-desc">
+                사업 기준 맞춤 검색 및<br />신청 가능 여부 즉시 판정
+              </div>
+            </div>
+
+            <div class="card feature-card hero">
+              <div class="f-num">02</div>
+              <div class="f-icon">📄</div>
+              <div class="f-name">Doc-Guide</div>
+              <span class="f-badge">수익화 모델</span>
+              <div class="f-desc">
+                서류 양식 제공 및 작성 실수 방지<br />체크리스트 서비스
+              </div>
+            </div>
+
+            <div class="card feature-card">
+              <div class="f-num">03</div>
+              <div class="f-icon">🔔</div>
+              <div class="f-name">Real-time Push</div>
+              <div class="f-desc">
+                지난 공고 재공지 및<br />실시간 알림 서비스
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Flow diagram -->
+          <div class="flow-diagram">
+            <div class="flow-node">
+              <div class="flow-icon">👤</div>
+              <div class="flow-lbl">사용자 조건</div>
+            </div>
+            <div class="flow-connector">
+              <div class="conn-line"></div>
+              <div class="conn-arr">▶</div>
+            </div>
+            <div class="flow-node engine">
+              <div class="flow-icon">⚡</div>
+              <div class="flow-lbl">비즈헬퍼 엔진</div>
+            </div>
+            <div class="flow-connector">
+              <div class="conn-line"></div>
+              <div class="conn-arr">▶</div>
+            </div>
+            <div class="flow-node">
+              <div class="flow-icon">🎯</div>
+              <div class="flow-lbl">최적 공고 매칭</div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- ────────────────────────────────────
+           SLIDE 4  |  Purple  |  수익화 / 방향성
+      ──────────────────────────────────────── -->
+      <section class="slide s4" role="region" aria-label="슬라이드 4: 서비스 방향성 및 수익화">
+        <div class="slide-bg"><div class="glow"></div></div>
+        <div class="slide-inner">
+
+          <div>
+            <div class="section-label lbl-p">SLIDE 04 — BUSINESS MODEL</div>
+            <h2 class="s4-title">지속 가능한 비즈니스 모델</h2>
+          </div>
+
+          <!-- Biz model card -->
+          <div class="card biz-card">
+            <div class="biz-icon">💳</div>
+            <div>
+              <div class="biz-title">결제 연계 모델</div>
+              <div class="biz-desc">
+                서류 양식 다운로드 및 제출 시스템 이용 시 결제 연계
+              </div>
+            </div>
+            <div class="biz-badge">핵심 수익원</div>
+          </div>
+
+          <!-- Effects label -->
+          <div class="effects-label">기대 효과</div>
+
+          <!-- Effect metric cards -->
+          <div class="effects-grid">
+
+            <div class="card effect-card">
+              <div class="effect-big">70%</div>
+              <div class="effect-lbl">서류 작성 시간 단축</div>
+            </div>
+
+            <div class="card effect-card">
+              <div class="effect-icon-lg">🛡️</div>
+              <div class="effect-lbl">부적격 탈락률 최소화</div>
+            </div>
+
+            <div class="card effect-card">
+              <div class="effect-icon-lg">🔗</div>
+              <div class="effect-lbl">한 번의 서류로<br />다수 사업 연계 신청</div>
+            </div>
+
+          </div>
+
+          <!-- Final message -->
+          <div class="final-msg">
+            <span class="final-spark">✨</span>
+            당신의 사업에 날개를 다는 가장 빠른 방법,&nbsp;<strong>비즈헬퍼</strong>
+          </div>
+
+        </div>
+      </section>
+
+    </div><!-- /#wrapper -->
+  </div><!-- /#deck -->
+
+  <script src="script.js"></script>
+</body>
+</html>
